@@ -1,0 +1,45 @@
+# Archivos generados automáticamente
+[Ll]ibrary/
+[Tt]emp/
+[Bb]uild/
+[Bb]uilds/
+[Ll]ogs/
+[Mm]emoryCaptures/
+
+# Unity caches
+.obj/
+*.userprefs
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.mdb
+*.opendb
+*.VC.db
+
+# VS / Rider
+.vscode/
+*.csproj
+*.unityproj
+*.sln
+*.suo
+*.tmp
+*.user
+*.userosscache
+*.sln.docstates
+.idea/
+
+# Autogenerados de paquetes
+*.apk
+*.aab
+*.unitypackage
+
+# TextMesh Pro
+[Tt]extMesh Pro/
+
+# Build de WebGL
+[Bb]uilds_WebGL/
+
+# Sistema operativo
+.DS_Store
+Thumbs.db
